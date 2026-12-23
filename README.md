@@ -57,6 +57,39 @@ Voici quelques-uns des projets sur lesquels j'ai travaillé :
 <table width="100%" cellspacing="0" cellpadding="0" style="border-collapse: separate; border-spacing: 0 12px;">
 
 
+<!-- ===== La vie qui bouscule ===== -->
+<tr>
+<td style="vertical-align: top; padding: 20px; background-color: #FFF8EF; border-radius: 8px; border: 1px solid #8B422A;">
+
+<h4>🌿 La vie qui bouscule</h4>
+
+<p><img src="https://img.shields.io/badge/Statut-Pr%C3%A9--lancement-orange?style=flat-square" alt="Pré-lancement" />
+<img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
+<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
+<img src="https://img.shields.io/badge/Contributions-bienvenues-success?style=flat-square" alt="Contributions bienvenues" /></p>
+
+<p><em>Les souvenirs se gardent. Les mots se transmettent.</em></p>
+
+<p>Un espace privé pour les souvenirs de famille : photos, vidéos, audios, histoires et <strong>messages différés</strong> remis à la date choisie ou après un décès documenté, avec 14 jours de grâce. Pas de réseau social, pas de publicité, pas de revente de données.</p>
+
+<p>
+<img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
+<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
+<img src="https://img.shields.io/badge/IA_locale-111111?style=flat-square&logo=ollama&logoColor=white" alt="IA locale" />
+<img src="https://img.shields.io/badge/Chiffrement-XChaCha20--Poly1305-purple?style=flat-square" alt="Chiffrement" />
+</p>
+
+<ul>
+  <li>🌐 <a href="https://lud972vic.github.io/LaVieQuiBouscule2027-28/">Découvrir la vitrine</a></li>
+  <li>🎬 <a href="https://lud972vic.github.io/LaVieQuiBouscule2027-28/demo/">Voir la démonstration</a></li>
+  <li>🐙 <a href="https://github.com/Lud972vic/LaVieQuiBouscule2027-28">Suivre le projet</a></li>
+</ul>
+
+<table align=left><tr><td><a href="https://lud972vic.github.io/LaVieQuiBouscule2027-28/"><img width="260" alt="La vie qui bouscule — carte de vœux 2026" src="https://lud972vic.github.io/LaVieQuiBouscule2027-28/images/noel-2026.webp" style="box-shadow: 0 0 10px rgba(0,0,0,0.5); border-radius: 6px;" /></a></td></tr></table>
+</td>
+</tr>
+
+
 <!-- ===== Jeu-de-dames ===== -->
 <tr>
 <td style="vertical-align: top; padding: 20px; background-color: #FFFFFF; border-radius: 8px; border: 1px solid #003399;">
