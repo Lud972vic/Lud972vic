@@ -57,19 +57,6 @@ Voici quelques-uns des projets sur lesquels j'ai travaillé :
 <table width="100%" cellspacing="0" cellpadding="0" style="border-collapse: separate; border-spacing: 0 12px;">
 
 
-<!-- ===== GitHub ===== -->
-<tr>
-<td style="vertical-align: top; padding: 20px; background-color: #F6F8FA; border-radius: 8px; border: 1px solid #57606A;">
-
-<h4>🐙 Mon GitHub</h4>
-
-<p><em>Tous mes projets, expérimentations et contributions au même endroit.</em></p>
-
-<p>🔗 <a href="https://github.com/Lud972vic">https://github.com/Lud972vic</a></p>
-</td>
-</tr>
-
-
 <!-- ===== La vie qui bouscule ===== -->
 <tr>
 <td style="vertical-align: top; padding: 20px; background-color: #FFF8EF; border-radius: 8px; border: 1px solid #8B422A;">
