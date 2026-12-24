@@ -57,6 +57,35 @@ Voici quelques-uns des projets sur lesquels j'ai travaillé :
 <table width="100%" cellspacing="0" cellpadding="0" style="border-collapse: separate; border-spacing: 0 12px;">
 
 
+<!-- ===== MIP ===== -->
+<tr>
+<td style="vertical-align: top; padding: 20px; background-color: #EEF4FF; border-radius: 8px; border: 1px solid #003399;">
+
+<h4>🚀 MIP — Mon Idée de Projet</h4>
+
+<p><img src="https://img.shields.io/badge/Statut-En_d%C3%A9veloppement-blue?style=flat-square" alt="En développement" />
+<img src="https://img.shields.io/badge/Symfony-000000?style=flat-square&logo=symfony&logoColor=white" alt="Symfony" />
+<img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
+<img src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white" alt="MariaDB" /></p>
+
+<p><em>Le portail interne des projets IT Dev.</em></p>
+
+<p>Un portail interne pour soumettre, qualifier, approuver, affecter, planifier et suivre les demandes de projets IT. Workflow complet, rôles, planning/Gantt, exports CSV/PDF, notifications in-app, administration des comptes et journal d'audit.</p>
+
+<p>
+<img src="https://img.shields.io/badge/Workflow-Symfony-000000?style=flat-square&logo=symfony&logoColor=white" alt="Workflow" />
+<img src="https://img.shields.io/badge/Planning-Gantt-00B6ED?style=flat-square" alt="Planning" />
+<img src="https://img.shields.io/badge/PDF-Dompdf-FF6600?style=flat-square" alt="PDF" />
+<img src="https://img.shields.io/badge/CI-GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="CI" />
+</p>
+
+<ul>
+  <li>🐙 <a href="https://github.com/Lud972vic/MIP-MonIdeeDeProjet">Voir le dépôt</a></li>
+</ul>
+</td>
+</tr>
+
+
 <!-- ===== La vie qui bouscule ===== -->
 <tr>
 <td style="vertical-align: top; padding: 20px; background-color: #FFF8EF; border-radius: 8px; border: 1px solid #8B422A;">
