@@ -79,6 +79,9 @@ Voici quelques-uns des projets sur lesquels j'ai travaillé :
 <img src="https://img.shields.io/badge/CI-GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="CI" />
 </p>
 
+<table align=left><tr><td><a href="images/mip-dashboard.png"><img width="320" alt="MIP — tableau de bord" src="images/mip-dashboard.png" style="border-radius: 6px; box-shadow: 0 0 10px rgba(0,0,0,0.25);" /></a></td></tr></table>
+<table align=left><tr><td><a href="images/mip-gantt.png"><img width="320" alt="MIP — vue Gantt" src="images/mip-gantt.png" style="border-radius: 6px; box-shadow: 0 0 10px rgba(0,0,0,0.25);" /></a></td></tr></table>
+
 <ul>
   <li>🐙 <a href="https://github.com/Lud972vic/MIP-MonIdeeDeProjet">Voir le dépôt</a></li>
 </ul>
